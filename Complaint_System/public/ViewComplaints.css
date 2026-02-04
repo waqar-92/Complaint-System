@@ -1,0 +1,48 @@
+
+#ComplaintsDiv{
+    background: white;
+    border-radius: 6px;
+    margin: 30px;
+    padding: 20px;
+    color: #075b92;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+}
+
+.CBox{
+    box-shadow: 1px 4px 15px rgb(12, 12, 12);
+    padding: 10px 25px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+
+}
+
+.id,.status,.cata,.date,.Area,.Near,.Des,.name,.email,.mobile{
+    display: flex;
+    gap: 3px;
+    color: #075b92;
+}
+
+.black{
+     color: #062235;
+
+}
+
+.id_Status{
+    display: flex;
+    justify-content: space-between;
+}
+
+.info,.Complainer_info{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.Des{
+    grid-column: 1/-1;
+}

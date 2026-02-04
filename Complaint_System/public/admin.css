@@ -1,0 +1,97 @@
+
+#ComplaintsDiv{
+    background: white;
+    border-radius: 6px;
+    margin: 30px;
+    padding: 20px;
+    color: #075b92;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+}
+
+.CBox{
+    box-shadow: 1px 4px 15px rgb(12, 12, 12);
+    padding: 10px 25px 20px 25px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+
+}
+
+.id,.status,.cata,.date,.Area,.Near,.Des,.name,.email,.mobile{
+    display: flex;
+    gap: 3px;
+    color: #075b92;
+}
+
+.black{
+     color: #062235;
+
+}
+
+.id_Status{
+    display: flex;
+    justify-content: space-between;
+}
+
+.info,.Complainer_info{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.Des{
+    grid-column: 1/-1;
+}
+
+.update{
+    display: flex;
+    justify-content: space-between;
+}
+
+.change input{
+     font-size: 20px;
+    padding: 5px 8px;
+    border-radius: 6px;
+    border: none;
+    box-shadow: inset 0px 0px 10px rgb(170, 168, 168);
+}
+
+.change input::placeholder {
+    color: rgba(3, 3, 3, 0.2);
+    font-size: 18px;
+}
+
+.change input{
+    outline: none;
+    border: none;
+}
+
+.change button{
+     border: none;
+    font-size: 20px;
+    background-color: #075b92;
+    border-radius: 6px;
+    color: white;
+    padding: 5px 8px;
+
+}
+
+.delete button{
+
+      border: none;
+    font-size: 20px;
+    background-color: #075b92;
+    border-radius: 6px;
+    color: white;
+    padding: 5px 8px;
+    width: 100%;
+}
+
+.updateButton:hover{
+    background-color: #053d63;
+
+}

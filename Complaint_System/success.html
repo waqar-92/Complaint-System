@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaint Submission</title>
+    <!-- Linking header.css for styling of header of page -->
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="./public/header.css">
+
+    <!-- linking js file -->
+    <script src="success.js" defer></script>
+
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <!-- styling of success message -->
+    <style>
+        main {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 70vh;
+        }
+
+        main div {
+            background: white;
+            padding: 20px 30px;
+            border-radius: 6px;
+            color: #075b92;
+
+        }
+
+        #DisplayBox {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        #Buttons{
+            display: flex;
+            /* justify-content: space-between; */
+            gap: 30px;
+        }
+
+        #Buttons a{
+            text-decoration: none;
+            color: #075b92;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 3px;
+            font-size: 18px;
+
+        }
+
+        #Buttons a:hover{
+            color: #032135;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header of page -->
+    <header>
+        <h1>Complaint Info</h1>
+        <nav>
+            <a href="/">Another_Complaint</a>
+            <a href="/ViewComplaint">View Complaints</a>
+        </nav>
+    </header>
+
+    <main>
+        <div>
+            <h2>Your Complaint Has Been Registered Successfully!</h2>
+            <div id="DisplayBox">
+                <p>Your Complaint ID is:</p>
+                <h3 id="complaintIdDisplay"></h3>
+            </div>
+
+            <div id="Buttons">
+                <a href="/"><i class='bx bxs-left-arrow-alt'></i> Register another complaint</a>
+                <a href="/ViewComplaint"> View Submitted Complaints <i class='bx bxs-right-arrow-alt' ></i></a>
+            </div>
+        </div>
+
+
+
+    </main>
+
+
+
+</body>
+
+</html>

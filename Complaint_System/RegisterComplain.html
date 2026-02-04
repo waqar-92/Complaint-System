@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Complain</title>
+
+    <!-- Linking header.css for styling of header of page -->
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="./public/header.css">
+
+    <!-- Linking RegisterComplian.css for styling -->
+    <link rel="stylesheet" href="RegisterComplain.css">
+    <link rel="stylesheet" href="./public/RegisterComplain.css">
+
+    <!-- Linking valadation javascripit file -->
+     <script src="Registration_Form_Validation.js" defer></script>
+     <script src="./public/Registration_Form_Validation.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header of page -->
+    <header>
+        <h1>Complaint Registration Portal</h1>
+        <nav>
+            <a href="/ViewComplaint">View-Complaints</a>
+            <a href="/Admin">Admin-Dashboard</a>
+        </nav>
+    </header>
+
+    <!-- main section of page -->
+    <main>
+
+        <form action="/submit-complaint" method="post" id="ComplaintForm">
+            <h1>Register Your Complaint</h1>
+
+            <!-- section of field for complainer info -->
+            <section class="Detail_Section">
+                <div id="nameBox">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name">
+                </div>
+                <div id="emailBox">
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="email" placeholder="Enter your email">
+                </div>
+                <div id="PhBox">
+                    <label for="phone">Mobile Number</label>
+                    <input type="text" name="phone" id="phone" placeholder="e.g : 03009999999">
+                </div>
+            </section>
+
+            <!-- section for gathering complaint area -->
+            <section class="Detail_Section">
+                <div id="AreaBox">
+                    <label for="area">Area Name</label>
+                    <input type="text" name="area" id="area" placeholder="Enter Area of complaint">
+                </div>
+                <div id="landmarkBox">
+                    <label for="landmark">Nearst Famous Landmark</label>
+                    <input type="text" name="landmark" id="landmark" placeholder="Enter Famous place for easy recognization">
+                </div>
+            </section>
+
+            <!-- section for gathering complaint information -->
+            <section class="Detail_Section">
+                <div id="IssueBox">
+                    <label for="issue_type">Issue Type</label>
+                    <select name="issue_type" id="issue_type" required>
+                        <option value="" disabled selected hidden>Choose an issue/problem type</option>
+                        <option value="Street Light Fault">Street Light Fault</option>
+                        <option value="Garbage Collection Delay">Garbage Collection Delay</option>
+                        <option value="Water Supply Problem">Water Supply Problem</option>
+                        <option value="Road Damage">Road Damage</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="date">Complaint Date</label>
+                    <input type="date" name="complaint_date" id="date" readonly>
+                </div>
+
+                <div id="explain_dev">
+                    <label for="explain">Issue Discriprion</label>
+                    <textarea name="description"  id="explain" placeholder="Provide Explaination of issue"></textarea>
+                </div>
+            </section>
+
+            <!-- submission button -->
+            <button type="submit" id="SubButton">Submit Complaint</button>
+        </form>
+    </main>
+
+</body>
+
+</html>

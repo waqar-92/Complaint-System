@@ -1,0 +1,16 @@
+{
+  "name": "open_ended_lab_task",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Registration_Form_Validation.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql2": "^3.16.2"
+  }
+}
